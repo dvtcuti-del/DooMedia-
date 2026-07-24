@@ -1,0 +1,6 @@
+{
+  "name": "DOO Media - Global Copyright & Asset Protection Vault",
+  "description": "Enterprise copyright registration, SHA-256 cryptographic timestamps, digital certificates, watermark studio, and automated DMCA enforcement platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
